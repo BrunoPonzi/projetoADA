@@ -1,0 +1,368 @@
+{
+  "filmes": [
+    {
+      "id": "1",
+      "titulo": "The Shawshank Redemption",
+      "ano": 1994,
+      "diretor": "Frank Darabont",
+      "duracaoMin": 142
+    },
+    {
+      "id": "2",
+      "titulo": "The Godfather",
+      "ano": 1972,
+      "diretor": "Francis Ford Coppola",
+      "duracaoMin": 175
+    },
+    {
+      "id": "3",
+      "titulo": "The Godfather Part II",
+      "ano": 1974,
+      "diretor": "Francis Ford Coppola",
+      "duracaoMin": 202
+    },
+    {
+      "id": "4",
+      "titulo": "The Dark Knight",
+      "ano": 2008,
+      "diretor": "Christopher Nolan",
+      "duracaoMin": 152
+    },
+    {
+      "id": "5",
+      "titulo": "12 Angry Men",
+      "ano": 1957,
+      "diretor": "Sidney Lumet",
+      "duracaoMin": 96
+    },
+    {
+      "id": "6",
+      "titulo": "Schindler's List",
+      "ano": 1993,
+      "diretor": "Steven Spielberg",
+      "duracaoMin": 195
+    },
+    {
+      "id": "7",
+      "titulo": "The Lord of the Rings: The Return of the King",
+      "ano": 2003,
+      "diretor": "Peter Jackson",
+      "duracaoMin": 201
+    },
+    {
+      "id": "8",
+      "titulo": "Pulp Fiction",
+      "ano": 1994,
+      "diretor": "Quentin Tarantino",
+      "duracaoMin": 154
+    },
+    {
+      "id": "9",
+      "titulo": "The Lord of the Rings: The Fellowship of the Ring",
+      "ano": 2001,
+      "diretor": "Peter Jackson",
+      "duracaoMin": 178
+    },
+    {
+      "id": "10",
+      "titulo": "The Good, the Bad and the Ugly",
+      "ano": 1966,
+      "diretor": "Sergio Leone",
+      "duracaoMin": 161
+    },
+    {
+      "id": "11",
+      "titulo": "Fight Club",
+      "ano": 1999,
+      "diretor": "David Fincher",
+      "duracaoMin": 139
+    },
+    {
+      "id": "12",
+      "titulo": "Forrest Gump",
+      "ano": 1994,
+      "diretor": "Robert Zemeckis",
+      "duracaoMin": 142
+    },
+    {
+      "id": "13",
+      "titulo": "Inception",
+      "ano": 2010,
+      "diretor": "Christopher Nolan",
+      "duracaoMin": 148
+    },
+    {
+      "id": "14",
+      "titulo": "The Lord of the Rings: The Two Towers",
+      "ano": 2002,
+      "diretor": "Peter Jackson",
+      "duracaoMin": 179
+    },
+    {
+      "id": "15",
+      "titulo": "Star Wars: Episode V - The Empire Strikes Back",
+      "ano": 1980,
+      "diretor": "Irvin Kershner",
+      "duracaoMin": 124
+    },
+    {
+      "id": "16",
+      "titulo": "The Matrix",
+      "ano": 1999,
+      "diretor": "The Wachowskis",
+      "duracaoMin": 136
+    },
+    {
+      "id": "17",
+      "titulo": "Goodfellas",
+      "ano": 1990,
+      "diretor": "Martin Scorsese",
+      "duracaoMin": 146
+    },
+    {
+      "id": "18",
+      "titulo": "One Flew Over the Cuckoo's Nest",
+      "ano": 1975,
+      "diretor": "Miloš Forman",
+      "duracaoMin": 133
+    },
+    {
+      "id": "19",
+      "titulo": "Se7en",
+      "ano": 1995,
+      "diretor": "David Fincher",
+      "duracaoMin": 127
+    },
+    {
+      "id": "20",
+      "titulo": "Seven Samurai",
+      "ano": 1954,
+      "diretor": "Akira Kurosawa",
+      "duracaoMin": 207
+    },
+    {
+      "id": "21",
+      "titulo": "It's a Wonderful Life",
+      "ano": 1946,
+      "diretor": "Frank Capra",
+      "duracaoMin": 130
+    },
+    {
+      "id": "22",
+      "titulo": "The Silence of the Lambs",
+      "ano": 1991,
+      "diretor": "Jonathan Demme",
+      "duracaoMin": 118
+    },
+    {
+      "id": "23",
+      "titulo": "City of God",
+      "ano": 2002,
+      "diretor": "Fernando Meirelles",
+      "duracaoMin": 130
+    },
+    {
+      "id": "24",
+      "titulo": "Saving Private Ryan",
+      "ano": 1998,
+      "diretor": "Steven Spielberg",
+      "duracaoMin": 169
+    },
+    {
+      "id": "25",
+      "titulo": "Spirited Away",
+      "ano": 2001,
+      "diretor": "Hayao Miyazaki",
+      "duracaoMin": 125
+    },
+    {
+      "id": "26",
+      "titulo": "Interstellar",
+      "ano": 2014,
+      "diretor": "Christopher Nolan",
+      "duracaoMin": 169
+    },
+    {
+      "id": "27",
+      "titulo": "Parasite",
+      "ano": 2019,
+      "diretor": "Bong Joon-ho",
+      "duracaoMin": 132
+    },
+    {
+      "id": "28",
+      "titulo": "Whiplash",
+      "ano": 2014,
+      "diretor": "Damien Chazelle",
+      "duracaoMin": 106
+    },
+    {
+      "id": "29",
+      "titulo": "The Green Mile",
+      "ano": 1999,
+      "diretor": "Frank Darabont",
+      "duracaoMin": 189
+    },
+    {
+      "id": "30",
+      "titulo": "Gladiator",
+      "ano": 2000,
+      "diretor": "Ridley Scott",
+      "duracaoMin": 155
+    },
+    {
+      "id": "31",
+      "titulo": "The Departed",
+      "ano": 2006,
+      "diretor": "Martin Scorsese",
+      "duracaoMin": 151
+    },
+    {
+      "id": "32",
+      "titulo": "The Lion King",
+      "ano": 1994,
+      "diretor": "Roger Allers",
+      "duracaoMin": 88
+    },
+    {
+      "id": "33",
+      "titulo": "Back to the Future",
+      "ano": 1985,
+      "diretor": "Robert Zemeckis",
+      "duracaoMin": 116
+    },
+    {
+      "id": "34",
+      "titulo": "Alien",
+      "ano": 1979,
+      "diretor": "Ridley Scott",
+      "duracaoMin": 117
+    },
+    {
+      "id": "35",
+      "titulo": "Blade Runner",
+      "ano": 1982,
+      "diretor": "Ridley Scott",
+      "duracaoMin": 117
+    },
+    {
+      "id": "36",
+      "titulo": "The Terminator",
+      "ano": 1984,
+      "diretor": "James Cameron",
+      "duracaoMin": 107
+    },
+    {
+      "id": "37",
+      "titulo": "Terminator 2: Judgment Day",
+      "ano": 1991,
+      "diretor": "James Cameron",
+      "duracaoMin": 137
+    },
+    {
+      "id": "38",
+      "titulo": "Jurassic Park",
+      "ano": 1993,
+      "diretor": "Steven Spielberg",
+      "duracaoMin": 127
+    },
+    {
+      "id": "39",
+      "titulo": "Titanic",
+      "ano": 1997,
+      "diretor": "James Cameron",
+      "duracaoMin": 195
+    },
+    {
+      "id": "40",
+      "titulo": "Avatar",
+      "ano": 2009,
+      "diretor": "James Cameron",
+      "duracaoMin": 162
+    },
+    {
+      "id": "41",
+      "titulo": "The Social Network",
+      "ano": 2010,
+      "diretor": "David Fincher",
+      "duracaoMin": 120
+    },
+    {
+      "id": "42",
+      "titulo": "Mad Max: Fury Road",
+      "ano": 2015,
+      "diretor": "George Miller",
+      "duracaoMin": 120
+    },
+    {
+      "id": "43",
+      "titulo": "The Grand Budapest Hotel",
+      "ano": 2014,
+      "diretor": "Wes Anderson",
+      "duracaoMin": 99
+    },
+    {
+      "id": "44",
+      "titulo": "La La Land",
+      "ano": 2016,
+      "diretor": "Damien Chazelle",
+      "duracaoMin": 128
+    },
+    {
+      "id": "45",
+      "titulo": "Coco",
+      "ano": 2017,
+      "diretor": "Lee Unkrich",
+      "duracaoMin": 105
+    },
+    {
+      "id": "46",
+      "titulo": "Toy Story",
+      "ano": 1995,
+      "diretor": "John Lasseter",
+      "duracaoMin": 81
+    },
+    {
+      "id": "47",
+      "titulo": "WALL·E",
+      "ano": 2008,
+      "diretor": "Andrew Stanton",
+      "duracaoMin": 98
+    },
+    {
+      "id": "48",
+      "titulo": "The Pianist",
+      "ano": 2002,
+      "diretor": "Roman Polanski",
+      "duracaoMin": 150
+    },
+    {
+      "id": "49",
+      "titulo": "Amélie",
+      "ano": 2001,
+      "diretor": "Jean-Pierre Jeunet",
+      "duracaoMin": 122
+    },
+    {
+      "id": "50",
+      "titulo": "The Truman Show",
+      "ano": 1998,
+      "diretor": "Peter Weir",
+      "duracaoMin": 103
+    },
+    {
+      "id": "fcff",
+      "titulo": "Inception",
+      "ano": 2010,
+      "diretor": "Christopher Nolan",
+      "duracaoMin": 148
+    },
+    {
+      "id": "9b34",
+      "titulo": "Inception",
+      "ano": 2010,
+      "diretor": "Christopher Nolan",
+      "duracaoMin": 148
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\client\JsonServerClient.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\DTO\FilmeRequestDTO.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\DTO\FilmeResponseDTO.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\DTO\PaginaDTO.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\exception\AplicacaoException.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\exception\ValidacaoExceptionHandler.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\model\Filme.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\repository\FilmeRepository.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\resource\FilmeResource.java
+C:\Users\C161614\IdeaProjects\projetofinalada\src\main\java\br\com\projeto\service\FilmeService.java

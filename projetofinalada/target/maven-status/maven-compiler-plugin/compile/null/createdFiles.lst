@@ -1,0 +1,11 @@
+br\com\projeto\DTO\FilmeRequestDTO.class
+br\com\projeto\exception\ValidacaoExceptionHandler.class
+br\com\projeto\exception\ValidacaoExceptionHandler$ErrorResponse.class
+br\com\projeto\resource\FilmeResource.class
+br\com\projeto\repository\FilmeRepository.class
+br\com\projeto\client\JsonServerClient.class
+br\com\projeto\model\Filme.class
+br\com\projeto\DTO\PaginaDTO.class
+br\com\projeto\client\JsonServerClient$FilmeExterno.class
+br\com\projeto\DTO\FilmeResponseDTO.class
+br\com\projeto\service\FilmeService.class
